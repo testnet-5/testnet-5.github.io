@@ -19,8 +19,8 @@ This list is young and still being filled in; pull requests are welcome.
 
 ## Faucets
 
-- [testnet5.com](https://testnet5.com/faucet/): 0.01 tBTC5 per claim
-- [testnet5.info](https://testnet5.info/testnet5/faucet): 0.01 tBTC5 per claim, needs a GitHub, Discord or X sign-in
+- [testnet5.com](https://testnet5.com/faucet/): 0.01 tbtc5 per claim
+- [testnet5.info](https://testnet5.info/testnet5/faucet): 0.01 tbtc5 per claim, needs a GitHub, Discord or X sign-in
 
 ## Pools
 

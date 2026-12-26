@@ -6,6 +6,7 @@ This list is young and still being filled in; pull requests are welcome.
 
 ## Wallets
 
+- [bitcoin-kernel wallet](https://bitcoin-kernel.com/testnet5/wallet.html): in the browser, nothing to install; it checks the whole chain itself
 - [Sparrow](https://sparrowwallet.com/): desktop wallet, testnet5 since [2.5.7](https://github.com/sparrowwallet/sparrow/releases/tag/2.5.7)
 
 ## Explorers
@@ -41,7 +42,7 @@ Also seen in coinbases: casa21.vinteum.org, Sv2 (plebhash), Public Pool on Umbre
 - [Bitcoin Core PR 35861](https://github.com/bitcoin/bitcoin/pull/35861): build the branch, then run with `-chain=testnet5`
 - [libbitcoin](https://github.com/libbitcoin): node and server
 - [satd](https://github.com/epochbtc/satd): Core-compatible node in Rust
-- [bitcoin-kernel/testnet5](https://github.com/bitcoin-kernel/testnet5): node in plain JavaScript
+- [bitcoin-kernel/testnet5](https://github.com/bitcoin-kernel/testnet5): node in plain JavaScript, which also [runs in a browser tab](https://bitcoin-kernel.com/testnet5/)
 - [rbitcoin for StartOS](https://github.com/remcoros/rbitcoin-startos): node package
 - [btcd](https://github.com/btcsuite/btcd/pull/2706): open pull request
 - [ElectrumX](https://github.com/spesmilo/electrumx/pull/409): merged

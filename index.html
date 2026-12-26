@@ -1,0 +1,57 @@
+---
+# The front page. The list below the buttons is README.md, so edit it there.
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testnet5: Bitcoin's newest test network</title>
+<meta name="description" content="Wallet, faucets, explorers and tools for testnet5, Bitcoin's newest test network.">
+<link rel="canonical" href="https://testnet-5.github.io/">
+<meta property="og:title" content="Testnet5: Bitcoin's newest test network">
+<meta property="og:description" content="Wallet, faucets, explorers and tools for testnet5.">
+<meta property="og:url" content="https://testnet-5.github.io/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236aeb33'/%3E%3Ctext x='16' y='23' font-family='sans-serif' font-size='20' font-weight='800' text-anchor='middle' fill='%2317211b'%3E5%3C/text%3E%3C/svg%3E">
+<style>
+  :root{color-scheme:light;--bg:#f7f8f3;--fg:#17211b;--mut:#5d685f;--bd:#e1e6dd;--pan:#fffefb;--ac:#36990f;--ac2:#25700a;--t5:#6aeb33}
+  @media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#121815;--fg:#e8efe9;--mut:#9aa79d;--bd:#2a352e;--pan:#19221d;--ac:#6aeb33;--ac2:#8bf05e}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+  main{max-width:860px;margin:0 auto;padding:56px 20px 64px}
+  a{color:var(--ac2);text-underline-offset:3px}
+  :focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+  h1,h2{font-family:Manrope,"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.03em;line-height:1.2}
+  h1{font-size:clamp(40px,9vw,64px);font-weight:800;margin:0}
+  h1 span{background:var(--t5);color:#17211b;padding:0 .14em;border-radius:.16em}
+  .lead{font-size:20px;color:var(--mut);max-width:34em;margin:18px 0 32px}
+  .go{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+  .go a{display:block;padding:20px;border:1px solid var(--bd);border-radius:18px;background:var(--pan);color:var(--fg);text-decoration:none}
+  .go a:hover{border-color:var(--ac)}
+  .go b{display:block;font-size:20px}.go small{font-size:15px;color:var(--mut)}
+  .go .first{background:var(--t5);border-color:var(--t5);color:#17211b}.go .first small{color:#24401a}
+  .list{margin-top:56px;border-top:1px solid var(--bd);overflow-wrap:anywhere}
+  .list h2{font-size:24px;margin:40px 0 10px;scroll-margin-top:16px}
+  .list ul{margin:0;padding-left:20px}.list li{margin:6px 0}
+  .list code{font:14px/1.4 "IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+  .list table{border-collapse:collapse;width:100%;font-size:15px}.list td,.list th{text-align:left;vertical-align:top;padding:8px 12px 8px 0;border-bottom:1px solid var(--bd)}
+  footer{margin-top:48px;color:var(--mut);font-size:15px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Testnet<span>5</span></h1>
+  <p class="lead">Bitcoin's newest test network. The coins are worth nothing, so you can try anything.</p>
+  <nav class="go">
+    <a class="first" href="https://bitcoin-kernel.com/testnet5/wallet.html"><b>Open a wallet</b><small>In your browser, nothing to install</small></a>
+    <a href="#faucets"><b>Get test coins</b><small>Free, from a faucet</small></a>
+    <a href="#explorers"><b>Look something up</b><small>Blocks, payments and addresses</small></a>
+  </nav>
+  <div class="list">
+{% capture readme %}{% include_relative README.md %}{% endcapture %}{% assign parts = readme | split: "## Wallets" %}{{ parts | last | prepend: "## Wallets" | markdownify }}
+  </div>
+  <footer>Something missing? <a href="https://github.com/testnet-5/testnet-5.github.io">Add it on GitHub</a>.</footer>
+</main>
+</body>
+</html>
